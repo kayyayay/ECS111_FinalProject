@@ -1,0 +1,10 @@
+statsbombpy
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+jupyter
+notebook
+xgboost
+imbalanced-learn
